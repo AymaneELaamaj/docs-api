@@ -11,4 +11,4 @@ CREATE TABLE documents (
     created_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 
-CREATE INDEX idx_documents_type_id ON documents(statut);
+CREATE INDEX idx_documents_statut  ON documents(statut);
